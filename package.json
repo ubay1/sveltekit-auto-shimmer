@@ -1,6 +1,26 @@
 {
-  "name": "sveltekit-project",
-  "version": "0.0.1",
+  "name": "@ubay182/sveltekit-auto-shimmer",
+  "version": "0.1.0",
+  "description": "Sveltekit auto shimmer loading component",
+  "private": false,
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ubay1/sveltekit-auto-shimmer.git"
+  },
+  "keywords": [
+    "sveltekit",
+    "shimmer",
+    "skeleton",
+    "loading",
+    "auto-shimmer"
+  ],
+  "author": "ubay182",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/ubay1/sveltekit-auto-shimmer/issues"
+  },
+  "homepage": "https://github.com/ubay1/sveltekit-auto-shimmer#readme",
   "files": [
     "dist",
     "!dist/**/*.test.*",
@@ -11,7 +31,6 @@
   ],
   "svelte": "./dist/index.js",
   "types": "./dist/index.d.ts",
-  "type": "module",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
@@ -40,8 +59,5 @@
     "svelte-check": "^4.4.6",
     "typescript": "^6.0.2",
     "vite": "^8.0.7"
-  },
-  "keywords": [
-    "svelte"
-  ]
+  }
 }
